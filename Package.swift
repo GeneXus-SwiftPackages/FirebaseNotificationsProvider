@@ -14,7 +14,7 @@ let package = Package(
 	dependencies: [
 		.gxFramework("GXCoreBL"),
 		.gxFramework("GXCoreModule_SD_Notifications"),
-		.package(url: "https://github.com/firebase/firebase-ios-sdk.git", .upToNextMajor(from: "12.3.0"))
+		.package(url: "https://github.com/firebase/firebase-ios-sdk.git", .upToNextMajor(from: "13.0.0"))
 	],
 	targets: [
 		.target(name: "FirebaseNotificationProvider",
